@@ -1,0 +1,9 @@
+oraculo-api - microservicio del Oraculo de la Niebla
+
+1) Crea la tabla: abre database/consultas.sql, copia su contenido y ejecutalo en Neon (SQL Editor).
+2) Copia .dev.vars.example como .dev.vars y pega tu DATABASE_URL de Neon (contrasena visible).
+   El archivo .dev.vars debe quedar junto a package.json, NO dentro de src.
+3) En la terminal, dentro de esta carpeta:
+     npm install
+     npm run dev
+4) Prueba http://localhost:8787/health  -> {"estado":"ok"}

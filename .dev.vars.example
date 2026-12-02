@@ -1,0 +1,4 @@
+# Copia este archivo como .dev.vars (sin .example) en la RAIZ del proyecto
+# y pega tu cadena de conexion de Neon, en una sola linea y sin comillas.
+# .dev.vars NUNCA se sube a GitHub.
+DATABASE_URL=postgresql://usuario:contrasena@ep-xxxx.neon.tech/neondb?sslmode=require
